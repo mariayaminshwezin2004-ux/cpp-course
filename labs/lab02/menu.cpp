@@ -52,6 +52,8 @@ int main() {
             case 0:
                    cout << "Existing the program." << endl;
                    break;
+            default:
+                   cout << "Invalid choice" << endl;
         }
     }while(choice != 0);
     
